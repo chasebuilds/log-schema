@@ -200,6 +200,10 @@ python -m pytest -q
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 
+## Related projects
+
+- [logsieve](https://github.com/chasebuilds/logsieve): log search and triage
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
