@@ -1,0 +1,38 @@
+[
+  {
+    "kind": "new_field",
+    "field": "feature.foxtrot_charlie"
+  },
+  {
+    "kind": "missing_field",
+    "field": "bytes"
+  },
+  {
+    "kind": "presence_change",
+    "field": "service"
+  },
+  {
+    "kind": "type_drift",
+    "field": "http.status"
+  },
+  {
+    "kind": "timestamp_format_change",
+    "field": "ts"
+  },
+  {
+    "kind": "cardinality_spike",
+    "field": "http.route"
+  },
+  {
+    "kind": "enum_new_values",
+    "field": "region"
+  },
+  {
+    "kind": "numeric_range_shift",
+    "field": "latency_ms"
+  },
+  {
+    "kind": "new_template",
+    "field": "msg"
+  }
+]
