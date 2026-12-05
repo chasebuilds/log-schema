@@ -202,7 +202,7 @@ CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 
 ## Related projects
 
-- [logsieve](https://github.com/chasebuilds/logsieve): log search and triage
+- [logsieve](https://github.com/chasebuilds/logsieve): log template mining and anomaly scoring
 
 ## License
 
